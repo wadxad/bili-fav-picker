@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "B 站收藏助手 · Bili Fav Picker",
+  "version": "1.0.0",
+  "description": "点击收藏时，根据 UP 主或视频标题预选已有收藏夹。支持自定义别名和 UID，手动确认。",
+  "permissions": ["storage"],
+  "icons": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png","128":"icons/128.png"},
+  "action": {"default_popup":"settings.html","default_title":"收藏夹匹配设置"},
+  "options_page": "settings.html",
+  "content_scripts": [{
+    "matches": ["https://www.bilibili.com/video/*"],
+    "js": ["matcher.js","favorite.js"]
+  }]
+}

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>B 站收藏助手</title>
+<link rel="stylesheet" href="settings.css">
+<main>
+<header><img src="icons/48.png" alt="" width="40" height="40"><div><h1>B 站收藏助手</h1><small>Bili Fav Picker</small></div></header>
+<label class="switch"><input type="checkbox" id="enabled" checked>点击收藏时自动选夹</label>
+<p>优先匹配 UP 主，再从标题找同名收藏夹。勾选后可手动调整，最后由你点「确定」。</p>
+<label for="rules">自定义规则 <small>选填 · 每行一条</small></label>
+<textarea id="rules" spellcheck="false" placeholder="小星 = 星光电台&#10;UID:123456 = 星光电台"></textarea>
+<p>左侧填别名或 UID，右侧填已有收藏夹名称。导入 TXT 会追加到编辑框，保存后生效。</p>
+<footer><button id="import">导入 TXT</button><input hidden type="file" id="file" accept=".txt"><button id="save">保存设置</button></footer>
+<div role="status" id="status">设置仅保存在当前浏览器</div>
+</main>
+<script src="matcher.js"></script>
+<script src="settings.js"></script>
+</html>
